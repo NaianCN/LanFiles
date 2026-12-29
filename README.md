@@ -174,4 +174,6 @@ LanFiles is a zero-dependency LAN file transfer tool built on the Python standar
 
 作者：GPT、Gemini、Claude。项目维护与发布：NaianCN。完整署名见 [AUTHORS.md](AUTHORS.md)。
 
-MIT License，见 [LICENSE](LICENSE)。
+当前源码采用 [MIT + No Capture 1.1（MITNC-1.1）](LICENSE)。
+
+本次许可变更不影响已发布的版本。仓库中现有的 `LanFiles.app`、`lanfiles-macos.zip` 和 `lanfiles-win.zip` 仍沿用发布时的许可。
